@@ -39,7 +39,7 @@ Welcome to the `gitrdone4` CS 207 project wiki! The aim is to gather project req
 - Non-uniform time series
 - ArrayTimeSeries
 	- ~~storing both values as `np.array`~~
-	- checking for same length in `times` and `values`
+	- ~~checking for same length in `times` and `values`~~
 	- ~~`__iter__`~~
 	- ~~`itertimes`~~
 	- ~~`iteritems`~~
