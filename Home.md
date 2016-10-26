@@ -48,7 +48,7 @@ Welcome to the `gitrdone4` CS 207 project wiki! The aim is to gather project req
 	- ~~`__setitem__`~~
 - ~~`interpolate`~~
 - ~~lazy evaluation~~
-	- *`LazyOperation` class*
+	- ~~`LazyOperation` class~~
 	- ~~`@lazy`~~
 	- ~~`lazy_add`~~
 	- ~~`lazy_mul`~~
