@@ -5,9 +5,9 @@ Welcome to the `gitrdone4` CS 207 project wiki! The aim is to gather project req
 ## MILESTONE 1
 
 ### General stuff
+- Need to finish abstracting methods from TimeSeries and ArrayTimeSeries
 - We should get rid of explicit calls to `super()` in dunder methods
 - Unify docstrings & enforce PEP 8
-- How are we doing on tests?
 - Implement repo as a `pyscaffold` package
 
 ### Part I
@@ -68,9 +68,9 @@ Welcome to the `gitrdone4` CS 207 project wiki! The aim is to gather project req
 	- ~~`__pos__`~~
 
 ### Part V
-- `TimeSeriesInterface ABC`
+- ~~`TimeSeriesInterface ABC`~~
 - `SizedContainerTimeSeriesInterface ABC`
-- reparent existing classes `TimeSeries`, `ArrayTimeSeries`
+- ~~reparent existing classes `TimeSeries`, `ArrayTimeSeries`~~
 - create new `StreamTimeSeriesInterface`
 	- `produce()` that simulates `chunk` values
 - create `SimulatedTimeSeries` class
