@@ -5,7 +5,7 @@ Welcome to the `gitrdone4` CS 207 project wiki! The aim is to gather project req
 ## MILESTONE 1
 
 ### General stuff
-- We should get rid of explicit calls to `super()` in dunder methods
+- ~~We should get rid of explicit calls to `super()` in dunder methods~~
 - `ArrayTimeSeries` needs refactoring:
 - Unify docstrings & enforce PEP 8
 - How are we doing on tests?
