@@ -69,9 +69,9 @@ Welcome to the `gitrdone4` CS 207 project wiki! The aim is to gather project req
 	- ~~`__pos__`~~
 
 ### Part V
-~~- `TimeSeriesInterface ABC`~~
-~~- `SizedContainerTimeSeriesInterface ABC`~~
-~~- reparent existing classes `TimeSeries`, `ArrayTimeSeries`~~
+- ~~`TimeSeriesInterface ABC`~~
+- ~~`SizedContainerTimeSeriesInterface ABC`~~
+- ~~reparent existing classes `TimeSeries`, `ArrayTimeSeries`~~
 - create new `StreamTimeSeriesInterface`
 	- `produce()` that simulates `chunk` values
 - create `SimulatedTimeSeries` class
