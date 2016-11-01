@@ -72,9 +72,9 @@ Welcome to the `gitrdone4` CS 207 project wiki! The aim is to gather project req
 - ~~`TimeSeriesInterface ABC`~~
 - ~~`SizedContainerTimeSeriesInterface ABC`~~
 - ~~reparent existing classes `TimeSeries`, `ArrayTimeSeries`~~
-- create new `StreamTimeSeriesInterface`
-	- `produce()` that simulates `chunk` values
-- create `SimulatedTimeSeries` class
-- mean and std dev
-	- `mean()` and `std()` at optimal point in hierarchy
-	- `online_mean()` and `online_std()` for `StreamTimeSeriesInterface`
+- ~~create new `StreamTimeSeriesInterface`~~
+	- ~~`produce()` that simulates `chunk` values~~
+- ~~create `SimulatedTimeSeries` class~~
+- ~~mean and std dev~~
+	- ~~`mean()` and `std()` at optimal point in hierarchy~~
+	- ~~`online_mean()` and `online_std()` for `StreamTimeSeriesInterface`~~
