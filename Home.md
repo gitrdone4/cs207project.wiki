@@ -23,14 +23,14 @@ Extracredit Part 9 (must do at least 1):
 
 *** 
 
-### Part 10 ([Rest API](https://iacs-cs207.github.io/cs207-2016/projects/project10.html):
+### Part 10 ([Rest API](https://iacs-cs207.github.io/cs207-2016/projects/project10.html)):
 
 First, setup a relational database with fake metadata:
 
-- [ ] (1) keeping the ids of the 1000 timeseries from previous project missives, add random metadata for a floating point field blarg which takes continuous values on [0,1] drawn from a Uniform distribution.
-- [ ] (2) randomly drawn from letters A-F to create a field level associated with each id.
-- [ ] (3) throw this information along with the mean (mean) and standard deviation(std) of the time series into a relational database.
-- [ ] (4) support an additional query supported by your custom database server which returns a time-series for an id. Expose this to your command line program.
+- [ ] keeping the ids of the 1000 timeseries from previous project missives, add random metadata for a floating point field blarg which takes continuous values on [0,1] drawn from a Uniform distribution.
+- [ ] randomly drawn from letters A-F to create a field level associated with each id.
+- [ ] throw this information along with the mean (mean) and standard deviation(std) of the time series into a relational database.
+- [ ] support an additional query supported by your custom database server which returns a time-series for an id. Expose this to your command line program.
 
 Second write a REST API that queries this relational database. Endpoints we must support:
 
