@@ -5,10 +5,10 @@ Welcome to the `gitrdone4` CS 207 project wiki! The aim is to gather project req
 ## MILESTONE 3
 
 
-### Part 9 ([Socket Part 7 Extension](https://iacs-cs207.github.io/cs207-2016/projects/project8.html):
-	- replace the unbalanced binary tree database by a red black one. @done 
-	- replace file IO from part 7 with storage manger
-	-  replace your command line client program with one that keeps the same interface but communicates with the server over a socket. Must support 2 You must now support two possible queries: 
+### Part 9 ([Socket Part 7 Extension](https://iacs-cs207.github.io/cs207-2016/projects/project8.html)):
+- replace the unbalanced binary tree database by a red black one. @done 
+- replace file IO from part 7 with storage manger
+-  replace your command line client program with one that keeps the same interface but communicates with the server over a socket. Must support 2 You must now support two possible queries: 
 		- (1) compute the closest from a time-series which is in the database (the argument here is the id) 
 		- (2) compute the distance from a time-series provided and thus shipped over the wire to the server.
 	- You will need to develop a protocol to communicate between client and server, and set up the sockets.
