@@ -5,7 +5,7 @@ Welcome to the `gitrdone4` CS 207 project wiki! The aim is to gather project req
 ## MILESTONE 3
 
 
-### Part 9 ([Socket Part 7 Extension](https://iacs-cs207.github.io/cs207-2016/projects/project8.html)):
+### Part 9 ([Socket Part 7 Extension](https://iacs-cs207.github.io/cs207-2016/projects/project9.html)):
 
 - [x] ~~replace the unbalanced binary tree database by a red black one.~~
 - [ ] replace file IO from part 7 with storage manger
