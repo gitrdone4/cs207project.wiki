@@ -44,9 +44,9 @@ Second write a REST API that queries this relational database. Endpoints we must
 *** 
 
 ### Part 11 ([Web UI](https://iacs-cs207.github.io/cs207-2016/projects/project11.html)):
-- [x] Write a single-page UI which takes any of the following  to our REST endpoint:
-	- [x] a time-series id
-	- [x] uploaded time series file
+- [x] ~~Write a single-page UI which takes any of the following  to our REST endpoint:~~
+	- [x] ~~a time-series id~~
+	- [x] ~~uploaded time series file~~
 	- [ ] my creating a new flask endpoint which takes HTML POST file uploads on the server and calls the appropriate python code directly, bypassing the REST API).
 - [ ] Then with submitted/called TS in hand:
 	- [ ] draw the target curve (using a javascript library like flot, see http://www.flotcharts.org)
