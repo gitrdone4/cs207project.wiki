@@ -27,14 +27,14 @@ Extracredit Part 9 (must do at least 1):
 
 First, setup a relational database with fake metadata:
 
-- [ ] keeping the ids of the 1000 timeseries from previous project missives, add random metadata for a floating point field blarg which takes continuous values on [0,1] drawn from a Uniform distribution.
-- [ ] randomly drawn from letters A-F to create a field level associated with each id.
-- [ ] throw this information along with the mean (mean) and standard deviation(std) of the time series into a relational database.
+- [x ] keeping the ids of the 1000 timeseries from previous project missives, add random metadata for a floating point field blarg which takes continuous values on [0,1] drawn from a Uniform distribution.
+- [x] randomly drawn from letters A-F to create a field level associated with each id.
+- [x] throw this information along with the mean (mean) and standard deviation(std) of the time series into a relational database.
 - [ ] support an additional query supported by your custom database server which returns a time-series for an id. Expose this to your command line program.
 
 Second write a REST API that queries this relational database. Endpoints we must support:
 
-- [ ] /timeseries GET should send back a json with metadata from all the time series
+- [x] /timeseries GET should send back a json with metadata from all the time series
 - [ ] /timeseries POST adds a new timeseries into the database given a json which has a key for an id and a key for the timeseries, and returns the timeseries
 - [ ] /timeseries/id should send back metadata and the timeseries itself in a JSON payload
 - [ ] /timeseries?mean_in=1.5-1.53 type queries should now be supported and send back only metadata. For continuous variables you only need to support range queries with string mean_in=1.5-1.53 whereas for discrete variables(level here) you need to support equals and in level_in=A,B,C or level=A. For simpilicity we wont support equals or less-than/greater-than type queries on continuous variables. Finally we'll support only one query at a time (so no combined SELECTs on the database). This will enable you to develop either in DBAPI2 or SQLAlchemy (your choice, although I think that using Flask-SQLAlchemy is a bit easier).
