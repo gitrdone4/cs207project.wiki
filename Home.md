@@ -27,7 +27,7 @@ Extracredit Part 9 (must do at least 1):
 
 First, setup a relational database with fake metadata:
 
-- [x ] keeping the ids of the 1000 timeseries from previous project missives, add random metadata for a floating point field blarg which takes continuous values on [0,1] drawn from a Uniform distribution.
+- [x] keeping the ids of the 1000 timeseries from previous project missives, add random metadata for a floating point field blarg which takes continuous values on [0,1] drawn from a Uniform distribution.
 - [x] randomly drawn from letters A-F to create a field level associated with each id.
 - [x] throw this information along with the mean (mean) and standard deviation(std) of the time series into a relational database.
 - [ ] support an additional query supported by your custom database server which returns a time-series for an id. Expose this to your command line program.
