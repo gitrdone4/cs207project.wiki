@@ -9,10 +9,10 @@ Welcome to the `gitrdone4` CS 207 project wiki! The aim is to gather project req
 
 - [x] ~~replace the unbalanced binary tree database by a red black one.~~
 - [x] ~~replace file IO from part 7 with storage manger~~
-- [ ]  replace your command line client program with one that keeps the same interface but communicates with the server over a socket. You must now support two possible queries:
-	- [ ] (1) compute the closest from a time-series which is in the database (the argument here is the id)
-	- [ ] (2) compute the distance from a time-series provided and thus shipped over the wire to the server.
-- [ ] You will need to develop a protocol to communicate between client and server, and set up the sockets.
+- [x]  ~~replace your command line client program with one that keeps the same interface but communicates with the server over a socket. You must now support two possible queries:~~
+	- [x] ~~(1) compute the closest from a time-series which is in the database (the argument here is the id)~~
+	- [x] ~~(2) compute the distance from a time-series provided and thus shipped over the wire to the server.~~
+- [x] ~~You will need to develop a protocol to communicate between client and server, and set up the sockets.~~
 
 Extracredit Part 9 (must do at least 1):
 
@@ -27,17 +27,17 @@ Extracredit Part 9 (must do at least 1):
 
 First, setup a relational database with fake metadata:
 
-- [x] keeping the ids of the 1000 timeseries from previous project missives, add random metadata for a floating point field blarg which takes continuous values on [0,1] drawn from a Uniform distribution.
-- [x] randomly drawn from letters A-F to create a field level associated with each id.
-- [x] throw this information along with the mean (mean) and standard deviation(std) of the time series into a relational database.
+- [x] ~~keeping the ids of the 1000 timeseries from previous project missives, add random metadata for a floating point field blarg which takes continuous values on [0,1] drawn from a Uniform distribution.~~
+- [x] ~~randomly drawn from letters A-F to create a field level associated with each id.~~
+- [x] ~~throw this information along with the mean (mean) and standard deviation(std) of the time series into a relational database.~~
 - [ ] support an additional query supported by your custom database server which returns a time-series for an id. Expose this to your command line program.
 
 Second write a REST API that queries this relational database. Endpoints we must support:
 
-- [x] /timeseries GET should send back a json with metadata from all the time series
+- [x] ~~/timeseries GET should send back a json with metadata from all the time series~~
 - [ ] /timeseries POST adds a new timeseries into the database given a json which has a key for an id and a key for the timeseries, and returns the timeseries
 - [ ] /timeseries/id should send back metadata and the timeseries itself in a JSON payload
-- [x] /timeseries?mean_in=1.5-1.53 type queries should now be supported and send back only metadata. For continuous variables you only need to support range queries with string mean_in=1.5-1.53 whereas for discrete variables(level here) you need to support equals and in level_in=A,B,C or level=A. For simpilicity we wont support equals or less-than/greater-than type queries on continuous variables. Finally we'll support only one query at a time (so no combined SELECTs on the database). This will enable you to develop either in DBAPI2 or SQLAlchemy (your choice, although I think that using Flask-SQLAlchemy is a bit easier).
+- [x] ~~/timeseries?mean_in=1.5-1.53 type queries should now be supported and send back only metadata. For continuous variables you only need to support range queries with string mean_in=1.5-1.53 whereas for discrete variables(level here) you need to support equals and in level_in=A,B,C or level=A. For simpilicity we wont support equals or less-than/greater-than type queries on continuous variables. Finally we'll support only one query at a time (so no combined SELECTs on the database). This will enable you to develop either in DBAPI2 or SQLAlchemy (your choice, although I think that using Flask-SQLAlchemy is a bit easier).~~
 - [ ] /simquery GET should take a id=the_id querystring and use that as an id into the database to find the timeseries that are similar, sending back the ids of (say) the top 5.
 - [ ] /simquery POST should take a timeseries as an input in a JSON, carry out the query, and return the appropriate ids as well. This is an unusual use of POST.
 
