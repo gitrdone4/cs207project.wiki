@@ -16,8 +16,8 @@ Welcome to the `gitrdone4` CS 207 project wiki! The aim is to gather project req
 
 Extracredit Part 9 (must do at least 1):
 
-- [x] Option 1: let each thread in the server have access to a co-processor pool
-	- [x] EMEC: take your code to insert a time series and to create a vantage point and encapsulate these into functions which can be run in threads as well.
+- [x] ~~Option 1: let each thread in the server have access to a co-processor pool~~
+	- [x] ~~EMEC: take your code to insert a time series and to create a vantage point and encapsulate these~~ into functions which can be run in threads as well.
 - [ ] Option 2: Extend the interface in the client program to embed a lispy (stupidlang can be used as a base for this) query language which allows for similarity queries on our database.
 	- [ ] EMEC: Extend your query language to allow filtering queries on postgres metadata (test metadata will be provided in project10.html) We wont combine these as such queries will be slow in the the binary search tree database. But its worth it for you to think of how you might combine them in one database.
 
